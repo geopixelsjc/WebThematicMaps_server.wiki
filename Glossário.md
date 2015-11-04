@@ -1,0 +1,1 @@
+**Servlet** - O nome *servlet* vem da ideia de um pequeno servidor (servidorzinho, em inglês) cujo objetivo é receber chamadas HTTP, processá-las e devolver uma resposta ao cliente. Para mais informações selecionar [aqui](http://www.caelum.com.br/apostila-java-web/servlets/#5-2-servlets)
