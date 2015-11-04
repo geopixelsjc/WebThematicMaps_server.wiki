@@ -1,17 +1,17 @@
-#### ObservatÃ³rio
+#### Observatório
 
-##### [[CriaÃ§Ã£o do Ambiente de CompilaÃ§Ã£o]]
+##### [[Criação do Ambiente de Compilação]]
 
-##### [[ConfiguraÃ§Ã£o do repositÃ³rio]]
+##### [[Configuração do repositório]]
 
-##### [[ConfiguraÃ§Ã£o do Banco de Dados]]
+##### [[Configuração do Banco de Dados]]
 
-##### [[IntegraÃ§Ã£o contÃ­nua]]
+##### [[Integração contínua]]
 
-##### [[DicionÃ¡rio de Dados]]
+##### [[Dicionário de Dados]]
 
-##### [[GlossÃ¡rio]]
+##### [[Glossário]]
 
-##### [[LicenÃ§a]]
+##### [[Licença]]
 
 
